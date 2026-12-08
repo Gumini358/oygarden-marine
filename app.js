@@ -395,7 +395,9 @@ if (hourly.is_day[i] === 1) {
         card.innerHTML = `
             <h3>${hour}</h3>
 
-            <p class="temp-max"><div class="weather-icon">${getWeatherIcon(hourly.weather_code[i], hourly.is_day[i])}</div>${hourly.temperature_2m[i] ?? "–"} °C</p>
+            <div class="weather-icon">${getWeatherIcon(hourly.weather_code[i], hourly.is_day[i])}</div>
+<p class="temp-max">${hourly.temperature_2m[i] ?? "–"} °C</p>
+
             <p class="temp-min">Vind: ${hourly.wind_speed_10m[i] ?? "–"} m/s</p>
             <p class="rain-value">Nedbør: ${hourly.precipitation[i] ?? "–"} mm</p>
         `;
